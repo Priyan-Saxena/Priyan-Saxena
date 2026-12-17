@@ -1,7 +1,9 @@
+<!--
 &#x20;\<!--
 &#x20; Profile README for Priyan Saxena
 &#x20; Repository: Priyan-Saxena/Priyan-Saxena
-\-->
+
+<!--
 
 \<div align="center">
 
@@ -24,7 +26,8 @@
 \</div>
 
 ---
-
+\-->
+<!-- 
 ## 💫 About Me
 
 Hey! I'm **Priyan Saxena**, a second-year B.Tech Computer Science student at **Jaypee Institute of Information Technology, Noida**.
@@ -153,25 +156,10 @@ I'm passionate about exploring the intersection of software development, Artific
 
 \</div>
 
+\-->
 
-<!--
-**
-## Hi there 👋
-Priyan-Saxena/Priyan-Saxena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<!-- 
 # 💫 About Me:
 I'm Priyan Saxena, Btech CSE 2nd year student at Jaypee Institute of Information Technology Noida<br>currently learning - Data Structures & Algorithms (C++),  Artificial Intelligence and Machine Learning,- Exploring Generative AI, AI agents, and emerging technologies.<br>- Strengthening problem-solving and software development skills.
 
@@ -189,8 +177,9 @@ I'm Priyan Saxena, Btech CSE 2nd year student at Jaypee Institute of Information
 ---
 [![](https://komarev.com/ghpvc/?username=Priyan-Saxena&icon=0&color=0)](https://visitcount.itsvg.in)
 
-Proudly created with GPRM ( https://gprm.itsvg.in ) 
 
+Proudly created with GPRM ( https://gprm.itsvg.in ) 
+<!-- 
 ------------------------------------------------------------------------------------------------------------------
 -------------------------CODE 2 ----------------------------------------------------
 ---------------------------------------------##################################################
@@ -221,6 +210,8 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=priyan-saxena&show_icons=true&locale=en" alt="priyan-saxena" /></p>
 
--->
+
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=priyan-saxena&" alt="priyan-saxena" /></p>
+
+-->
