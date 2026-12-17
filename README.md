@@ -170,16 +170,16 @@ I'm Priyan Saxena, Btech CSE 2nd year student at Jaypee Institute of Information
 # 💻 Tech Stack:
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Priyan-Saxena&theme=jolly&hide_border=false&include_all_commits=false&count_private=false)<br/>
+<!-- ![](https://github-readme-stats.shion.dev/api?username=Priyan-Saxena&theme=jolly&hide_border=false&include_all_commits=false&count_private=false)<br/>  -->
 ![](https://streak-stats.demolab.com/?user=Priyan-Saxena&theme=jolly&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Priyan-Saxena&theme=jolly&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
 [![](https://komarev.com/ghpvc/?username=Priyan-Saxena&icon=0&color=0)](https://visitcount.itsvg.in)
 
-
-Proudly created with GPRM ( https://gprm.itsvg.in ) 
 <!-- 
+Proudly created with GPRM ( https://gprm.itsvg.in ) 
+
 ------------------------------------------------------------------------------------------------------------------
 -------------------------CODE 2 ----------------------------------------------------
 ---------------------------------------------##################################################
